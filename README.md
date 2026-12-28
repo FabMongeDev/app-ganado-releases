@@ -1,6 +1,6 @@
-# Control de Ganado: descargas
+# BarnGate: descargas
 
-Registro de animales para la finca: catálogo con fotos, ficha de cada animal, crías, ventas e historial de cambios. Funciona sin internet.
+**BarnGate Desktop** es el registro de animales para la finca: catálogo con fotos, ficha de cada animal, crías, ventas e historial de cambios. Funciona sin internet. Desde el teléfono se usa como **BarnGate Mobile**, conectado a la computadora por el wifi de la casa.
 
 ## Descargar
 
@@ -8,10 +8,10 @@ Entra a **[Releases](../../releases/latest)** y descarga el archivo de tu sistem
 
 | Sistema | Archivo |
 |---|---|
-| Windows 10 u 11 | `Control-de-Ganado-x.y.z-win-x64.exe` |
-| Mac con chip Apple (M1, M2, M3…) | `Control-de-Ganado-x.y.z-mac-arm64.dmg` |
-| Mac con Intel | `Control-de-Ganado-x.y.z-mac-x64.dmg` |
-| Linux | `Control-de-Ganado-x.y.z-linux-x86_64.AppImage` o `.deb` |
+| Windows 10 u 11 | `BarnGate-Desktop-x.y.z-win-x64.exe` |
+| Mac con chip Apple (M1, M2, M3…) | `BarnGate-Desktop-x.y.z-mac-arm64.dmg` |
+| Mac con Intel | `BarnGate-Desktop-x.y.z-mac-x64.dmg` |
+| Linux | `BarnGate-Desktop-x.y.z-linux-x86_64.AppImage` o `.deb` |
 
 ¿No sabes qué Mac tienes? Menú  → *Acerca de esta Mac*. Si dice «Chip Apple», usa `arm64`. Si dice «Procesador Intel», usa `x64`.
 
@@ -25,7 +25,7 @@ Por ahora los instaladores no están firmados, así que el sistema muestra un av
 Si dice que la app «está dañada», abre *Terminal* y escribe:
 
 ```
-xattr -cr "/Applications/Control de Ganado.app"
+xattr -cr "/Applications/BarnGate Desktop.app"
 ```
 
 **Linux:** al AppImage dale permiso de ejecución (`chmod +x`) y ábrelo. El `.deb` se instala con doble clic o con `sudo apt install ./archivo.deb`.
@@ -40,8 +40,10 @@ xattr -cr "/Applications/Control de Ganado.app"
 
 Los datos se guardan solo en tu computadora:
 
-- **Windows:** `%APPDATA%\Control de Ganado\datos`
-- **Mac:** `~/Library/Application Support/Control de Ganado/datos`
-- **Linux:** `~/.config/Control de Ganado/datos`
+- **Windows:** `%APPDATA%\BarnGate\datos`
+- **Mac:** `~/Library/Application Support/BarnGate/datos`
+- **Linux:** `~/.config/BarnGate/datos`
 
 Haz copias de esa carpeta con frecuencia. El respaldo automático llega en una próxima versión.
+
+Si usabas una versión anterior llamada «Control de Ganado», BarnGate copia tus datos la primera vez que abre. La carpeta vieja queda como respaldo y tiene un archivo LEAME que lo explica.
